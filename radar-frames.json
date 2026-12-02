@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-02T00:22:52.737082+00:00",
-  "wibTime": "07:22:52 WIB",
-  "obsTime": "02/12/2026 \u2022 00.15 WIB",
+  "updatedAt": "2026-12-02T00:33:12.728171+00:00",
+  "wibTime": "07:33:12 WIB",
+  "obsTime": "02/12/2026 \u2022 00.30 WIB",
   "region": "All Sumatera (WMS Nasional BMKG)",
   "bounds": [
     [
@@ -15,7 +15,7 @@
   ],
   "frames": [
     {
-      "id": "20",
+      "id": "40",
       "filename": "radar_sumsel_202612020005.png",
       "timestamp": "202612020005",
       "timeLabel": "02/12/2026 \u2022 00.05 WIB",
@@ -25,7 +25,7 @@
       "path": "radar_sumsel_202612020005.png"
     },
     {
-      "id": "10",
+      "id": "30",
       "filename": "radar_sumsel_202612020010.png",
       "timestamp": "202612020010",
       "timeLabel": "02/12/2026 \u2022 00.10 WIB",
@@ -35,7 +35,7 @@
       "path": "radar_sumsel_202612020010.png"
     },
     {
-      "id": "00",
+      "id": "20",
       "filename": "radar_sumsel_202612020015.png",
       "timestamp": "202612020015",
       "timeLabel": "02/12/2026 \u2022 00.15 WIB",
@@ -43,6 +43,26 @@
       "tilePrefix": "tile_202612020015_6",
       "url": "https://raw.githubusercontent.com/ciroxtreme/Uvuvew/main/radar_sumsel_202612020015.png",
       "path": "radar_sumsel_202612020015.png"
+    },
+    {
+      "id": "10",
+      "filename": "radar_sumsel_202612020025.png",
+      "timestamp": "202612020025",
+      "timeLabel": "02/12/2026 \u2022 00.25 WIB",
+      "layerName": "sidarma_mosaic_cmax:Indonesia_202612020025",
+      "tilePrefix": "tile_202612020025_6",
+      "url": "https://raw.githubusercontent.com/ciroxtreme/Uvuvew/main/radar_sumsel_202612020025.png",
+      "path": "radar_sumsel_202612020025.png"
+    },
+    {
+      "id": "00",
+      "filename": "radar_sumsel_202612020030.png",
+      "timestamp": "202612020030",
+      "timeLabel": "02/12/2026 \u2022 00.30 WIB",
+      "layerName": "sidarma_mosaic_cmax:Indonesia_202612020030",
+      "tilePrefix": "tile_202612020030_6",
+      "url": "https://raw.githubusercontent.com/ciroxtreme/Uvuvew/main/radar_sumsel_202612020030.png",
+      "path": "radar_sumsel_202612020030.png"
     }
   ]
 }
