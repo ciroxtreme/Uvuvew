@@ -1,0 +1,14 @@
+{
+  "name": "radar-bmkg-scraper",
+  "version": "1.0.0",
+  "description": "Automated BMKG Weather Radar Scraper to Telegram & Cloudflare KV",
+  "main": "scraper.js",
+  "scripts": {
+    "start": "node scraper.js"
+  },
+  "dependencies": {
+    "form-data": "^4.0.0",
+    "node-fetch": "^2.7.0",
+    "puppeteer-real-browser": "^1.3.14"
+  }
+}
