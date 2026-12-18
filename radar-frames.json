@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T00:44:04.698310+00:00",
-  "wibTime": "07:44:04 WIB",
-  "obsTime": "18/12/2026 \u2022 00.40 WIB",
+  "updatedAt": "2026-12-18T00:54:28.558885+00:00",
+  "wibTime": "07:54:28 WIB",
+  "obsTime": "18/12/2026 \u2022 00.50 WIB",
   "region": "All Sumatera (WMS Nasional BMKG)",
   "bounds": [
     [
@@ -16,26 +16,6 @@
   "frames": [
     {
       "id": "70",
-      "filename": "radar_sumsel_202612180005.png",
-      "timestamp": "202612180005",
-      "timeLabel": "18/12/2026 \u2022 00.05 WIB",
-      "layerName": "sidarma_mosaic_cmax:Indonesia_202612180005",
-      "tilePrefix": "tile_202612180005_6",
-      "url": "https://raw.githubusercontent.com/ciroxtreme/Uvuvew/main/radar_sumsel_202612180005.png",
-      "path": "radar_sumsel_202612180005.png"
-    },
-    {
-      "id": "60",
-      "filename": "radar_sumsel_202612180010.png",
-      "timestamp": "202612180010",
-      "timeLabel": "18/12/2026 \u2022 00.10 WIB",
-      "layerName": "sidarma_mosaic_cmax:Indonesia_202612180010",
-      "tilePrefix": "tile_202612180010_6",
-      "url": "https://raw.githubusercontent.com/ciroxtreme/Uvuvew/main/radar_sumsel_202612180010.png",
-      "path": "radar_sumsel_202612180010.png"
-    },
-    {
-      "id": "50",
       "filename": "radar_sumsel_202612180015.png",
       "timestamp": "202612180015",
       "timeLabel": "18/12/2026 \u2022 00.15 WIB",
@@ -45,7 +25,7 @@
       "path": "radar_sumsel_202612180015.png"
     },
     {
-      "id": "40",
+      "id": "60",
       "filename": "radar_sumsel_202612180020.png",
       "timestamp": "202612180020",
       "timeLabel": "18/12/2026 \u2022 00.20 WIB",
@@ -55,7 +35,7 @@
       "path": "radar_sumsel_202612180020.png"
     },
     {
-      "id": "30",
+      "id": "50",
       "filename": "radar_sumsel_202612180025.png",
       "timestamp": "202612180025",
       "timeLabel": "18/12/2026 \u2022 00.25 WIB",
@@ -65,7 +45,7 @@
       "path": "radar_sumsel_202612180025.png"
     },
     {
-      "id": "20",
+      "id": "40",
       "filename": "radar_sumsel_202612180030.png",
       "timestamp": "202612180030",
       "timeLabel": "18/12/2026 \u2022 00.30 WIB",
@@ -75,7 +55,7 @@
       "path": "radar_sumsel_202612180030.png"
     },
     {
-      "id": "10",
+      "id": "30",
       "filename": "radar_sumsel_202612180035.png",
       "timestamp": "202612180035",
       "timeLabel": "18/12/2026 \u2022 00.35 WIB",
@@ -85,7 +65,7 @@
       "path": "radar_sumsel_202612180035.png"
     },
     {
-      "id": "00",
+      "id": "20",
       "filename": "radar_sumsel_202612180040.png",
       "timestamp": "202612180040",
       "timeLabel": "18/12/2026 \u2022 00.40 WIB",
@@ -93,6 +73,26 @@
       "tilePrefix": "tile_202612180040_6",
       "url": "https://raw.githubusercontent.com/ciroxtreme/Uvuvew/main/radar_sumsel_202612180040.png",
       "path": "radar_sumsel_202612180040.png"
+    },
+    {
+      "id": "10",
+      "filename": "radar_sumsel_202612180045.png",
+      "timestamp": "202612180045",
+      "timeLabel": "18/12/2026 \u2022 00.45 WIB",
+      "layerName": "sidarma_mosaic_cmax:Indonesia_202612180045",
+      "tilePrefix": "tile_202612180045_6",
+      "url": "https://raw.githubusercontent.com/ciroxtreme/Uvuvew/main/radar_sumsel_202612180045.png",
+      "path": "radar_sumsel_202612180045.png"
+    },
+    {
+      "id": "00",
+      "filename": "radar_sumsel_202612180050.png",
+      "timestamp": "202612180050",
+      "timeLabel": "18/12/2026 \u2022 00.50 WIB",
+      "layerName": "sidarma_mosaic_cmax:Indonesia_202612180050",
+      "tilePrefix": "tile_202612180050_6",
+      "url": "https://raw.githubusercontent.com/ciroxtreme/Uvuvew/main/radar_sumsel_202612180050.png",
+      "path": "radar_sumsel_202612180050.png"
     }
   ]
 }
